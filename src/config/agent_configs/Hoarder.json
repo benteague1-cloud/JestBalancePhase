@@ -1,0 +1,8 @@
+{
+    "name": "Hoarder",
+    "config": {
+        "aggression": 0.5,
+        "bluff": 0.0,
+        "finale_focus": 1.0
+    }
+}

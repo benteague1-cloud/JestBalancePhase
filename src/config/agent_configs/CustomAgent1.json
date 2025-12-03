@@ -1,0 +1,8 @@
+{
+    "name": "CustomAgent1",
+    "config": {
+        "aggression": 0.5,
+        "bluff": 0.1,
+        "finale_focus": 0.6
+    }
+}

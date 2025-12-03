@@ -1,0 +1,8 @@
+{
+    "name": "HandAGGBLUFF",
+    "config": {
+        "aggression": 1.0,
+        "bluff": 1.0,
+        "finale_focus": 0.0
+    }
+}

@@ -1,0 +1,29 @@
+The file `joker_effects.py` defines functions for applying various "joker effects" that modify poker hand ranks or types based on specific conditions. It organizes these effects into a central registry for easy access and extensibility.
+
+Here's an analysis of its key components:
+
+### Functions:
+
+1.  **`handle_boost(current_rank, hand_type, best_hand, player_cards, params)`**:
+    *   Applies an unconditional rank boost if the `hand_type` matches a `target_hand` (which can be a single string or a list) specified in `params`.
+    *   Returns the potentially modified rank and the original hand type.
+
+2.  **`handle_conditional_boost(current_rank, hand_type, best_hand, player_cards, params)`**:
+    *   Applies a rank boost only if a `condition_card` (specified in `params`) is present within the `best_hand` (the final 5-card hand).
+    *   Returns the potentially modified rank and the original hand type.
+
+3.  **`handle_hand_promotion(current_rank, hand_type, best_hand, player_cards, params)`**:
+    *   Promotes the hand to a new rank and hand type if a `target_rank` appears at least `required_count` times in the `best_hand`.
+    *   Returns the promoted rank and name, or the original values if the condition is not met.
+
+4.  **`handle_rank_conditional_boost(current_rank, hand_type, best_hand, player_cards, params)`**:
+    *   Applies a rank boost if a specific `target_rank` (from `params`) is found anywhere within the `player_cards` (the full 7-card pool available to the player). This function explicitly checks the full `player_cards` pool, distinguishing it from `handle_conditional_boost` which only checks `best_hand`.
+    *   Returns the potentially modified rank and the original hand type.
+
+### Central Registry:
+
+*   **`JOKER_EFFECTS`**: A dictionary that maps string keys (e.g., `'boost'`, `'hand_promotion'`) to their corresponding handler functions. This allows the game engine to dynamically apply effects by name, promoting modularity and extensibility.
+
+### Overall Design:
+
+The file follows a modular design, with each effect encapsulated in its own function. All effect handler functions share a consistent signature, accepting `current_rank`, `hand_type`, `best_hand`, `player_cards`, and `params`. This uniformity simplifies dynamic dispatch and integration with other parts of the game logic. The clear separation of concerns makes it easy to add or modify joker effects.

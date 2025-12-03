@@ -1,0 +1,77 @@
+{
+  "total_hands": 1277283127099383624220,
+  "hands": [
+    {
+      "name": "Broadway Overload",
+      "count": 137846528820,
+      "odds": 9265979622.651651,
+      "probability": 1.0792167053285935e-10
+    },
+    {
+      "name": "8 of a Kind + 5-Card Royal Flush",
+      "count": 1449397048320,
+      "odds": 881251364.889894,
+      "probability": 1.1347500155360813e-09
+    },
+    {
+      "name": "13-Card Royal Flush",
+      "count": 86569848668160,
+      "odds": 14754364.790395696,
+      "probability": 6.777655386770339e-08
+    },
+    {
+      "name": "All Red or All Black",
+      "count": 251989255788270,
+      "odds": 5068799.94983834,
+      "probability": 1.9728535548772115e-07
+    },
+    {
+      "name": "8 of a Kind",
+      "count": 8120692508909240,
+      "odds": 157287.46356275302,
+      "probability": 6.357785785012864e-06
+    },
+    {
+      "name": "Ten Pairs (Perfect)",
+      "count": 84712275274891264,
+      "odds": 15077.89895802705,
+      "probability": 6.632223778549916e-05
+    },
+    {
+      "name": "7 of a Kind",
+      "count": 419777335845154560,
+      "odds": 3042.763432017544,
+      "probability": 0.00032864861904066494
+    },
+    {
+      "name": "12+ Card Flush",
+      "count": 905771782703502000,
+      "odds": 1410.159988962135,
+      "probability": 0.0007091393939888984
+    },
+    {
+      "name": "13-Card Straight",
+      "count": 6069646872174133248,
+      "odds": 210.43779877129225,
+      "probability": 0.004751998005295706
+    },
+    {
+      "name": "6 of a Kind",
+      "count": 8710379718786957120,
+      "odds": 146.63920154301417,
+      "probability": 0.0068194588450937975
+    },
+    {
+      "name": "Double Four of a Kind",
+      "count": 78493135206916029600,
+      "odds": 16.27254566571119,
+      "probability": 0.061453199796953545
+    },
+    {
+      "name": "Perfect Symmetry (10 red, 10 black)",
+      "count": 250273166321386608400,
+      "odds": 5.103556029890831,
+      "probability": 0.19594180883743342
+    }
+  ]
+}

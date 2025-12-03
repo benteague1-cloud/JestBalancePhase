@@ -1,0 +1,8 @@
+{
+    "name": "Middle",
+    "config": {
+        "aggression": 0.5,
+        "bluff": 0.48214285714285715,
+        "finale_focus": 0.4732142857142857
+    }
+}
